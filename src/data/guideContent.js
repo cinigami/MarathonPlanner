@@ -43,7 +43,7 @@ export const coolDownStretches = [
 
 export const strengthCircuit = [
   { exercise: 'Glute Bridges', reps: '3 x 12', target: 'Hip stability, reduces knee load' },
-  { exercise: 'Clamshells (band)', reps: '3 x 15 each', target: 'IT band and hip strength' },
+  { exercise: 'Kettlebell Swings', reps: '3 x 12', target: 'Explosive hip power + glute activation' },
   { exercise: 'Wall Sits', reps: '3 x 30 sec', target: 'Quad endurance without impact' },
   { exercise: 'Single-Leg Deadlift', reps: '3 x 10 each', target: 'Balance + posterior chain' },
   { exercise: 'Step-Ups (low box)', reps: '3 x 10 each', target: 'Functional knee strength' },
